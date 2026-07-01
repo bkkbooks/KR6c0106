@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0106/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛暎卷上
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2734.xml
+    old_id: T85n2734
+hash: sha256:57390cc1b2180f73d9ef2cbf3e22b7e84217d5fa3a9c6811a354072b5d90475f
